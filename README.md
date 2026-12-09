@@ -1,4 +1,4 @@
-# I'm Ali
+# Ali
 
 **Computer Engineering student @ Concordia University** focused on **embedded systems, low-level software, and digital hardware**.  
 I like working as close to the hardware as possible :D

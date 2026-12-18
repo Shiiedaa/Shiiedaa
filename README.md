@@ -3,8 +3,7 @@
 **Computer Engineering student @ Concordia University** focused on **embedded systems, low-level software, and digital hardware**.  
 I like working as close to the hardware as possible :D
 - **Currently building & exploring:** 32-bit MIPS CPU design in VHDL and register-level AVR embedded C
-- **Leadership:** VP of Finance, University Kendo Club
-- **Based in:** Greater Montreal, QC
+- **Extracurriculars:** VP of Finance, University Kendo Club
 
 ---
 
